@@ -1,0 +1,8 @@
+type Instruction @entity(immutable: true) {
+  id: Bytes!
+  name: String! # string
+  age: BigInt! # uint256
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}

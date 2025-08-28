@@ -1,0 +1,8 @@
+{
+  "sepolia": {
+    "InfoContract": {
+      "address": "0x58d8A832302C43D7f8CBdCb38DDbAeFAD6737e1D",
+      "startBlock": 9052852
+    }
+  }
+}
